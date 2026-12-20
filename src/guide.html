@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>东校园 · 2026 | 中山大学广州校区</title>
+<style>
+:root{--ink:#113d34;--fern:#285f50;--dim:#5c7068;--paper:#f6f5ee;--rule:#cbd4c8;--clay:#98442c;--ochre:#e0bd81;font:16px/1.6 "PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body{margin:0}a{color:inherit;text-underline-offset:.24em;text-decoration-thickness:1px}
+a:hover{color:var(--clay)}
+h1,h2,h3,p,ol,figure{margin:0}button{font:inherit;color:inherit;padding:0;cursor:pointer;border:none;background:transparent}
+button:focus-visible,a:focus-visible{outline:3px solid #d3934d;outline-offset:3px}
+header{background:#113d34;color:#fffcf3;border-top:4px solid #cfad76}
+.wrap{width:min(94%,1556px);margin:auto}
+.mast{display:flex;align-items:center;justify-content:space-between;min-height:88px;gap:20px}
+.identity{display:flex;gap:23px;align-items:center}.identity img{width:157px;display:block}
+.identity h1{font:500 clamp(21px,1.7vw,29px)/1.24 "Songti SC","STSong","Noto Serif CJK SC",serif;letter-spacing:.145em;border-left:1px solid #87a498;padding-left:23px}
+.kicker{font:600 11px/1.4 "Avenir Next",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}.mast .kicker{color:#dfdccc;text-align:right}
+.mast .kicker b{color:var(--ochre);font-size:15px;font-variant-numeric:tabular-nums;margin-left:14px}
+.titles{margin:28px 0 15px;display:flex;align-items:center;justify-content:space-between;gap:12px}.titles .kicker{color:var(--clay)}
+.titles nav,footer nav{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;font-weight:550}
+.media{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,33%);align-items:start;gap:clamp(20px,2.3vw,40px)}
+.movie{min-width:0}.screen{position:relative;isolation:isolate;overflow:hidden;background:#11251f;aspect-ratio:16/9}
+video{display:block;width:100%;height:100%;object-fit:contain}
+.alert{position:absolute;inset:0;color:white;align-content:center;text-align:center;padding:16px;background:#172923}
+.caption{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:16px;padding:21px 0 18px;border-bottom:1px solid var(--rule)}
+#chapter{font:500 28px/48px "Avenir Next","Helvetica Neue",sans-serif;text-align:center;background:var(--ink);color:var(--paper);font-variant-numeric:tabular-nums}
+#title{letter-spacing:.055em;font:600 clamp(21px,1.6vw,29px)/1.4 "Songti SC","STSong",serif}
+#note{margin-top:5px;color:var(--dim);font-size:14px}
+.controls{display:flex;align-items:center;gap:10px}
+.controls button{border:1px solid #96a9a1;display:grid;place-items:center;width:34px;height:34px;border-radius:50%}
+.controls button:hover:not(:disabled){background:var(--ink);color:#fff}
+.controls button:disabled{opacity:.35;cursor:default}
+.controls svg{width:16px;fill:none;stroke:currentColor;stroke-width:1.7}
+#clock{font:500 13px "Avenir Next",monospace;letter-spacing:.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.figuretitle{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 9px}
+.figuretitle h2,.index h2{font-size:18px;font-weight:600;letter-spacing:.06em}
+.figuretitle p{font-size:12px;color:var(--dim)}
+.atlas{position:relative;background:#eeefe8;aspect-ratio:1410/1725;width:100%;overflow:hidden;isolation:isolate}
+.atlas>img,.atlas>svg{position:absolute;inset:0;width:100%;height:100%}
+.atlas>svg{pointer-events:none}
+.maptext{font-size:31px;fill:#52746e;letter-spacing:.15em;font-family:"Songti SC",serif}
+.pin{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;background:#123f37;color:white;font:600 clamp(9px,.83vw,12px)/1 "Avenir Next",Arial,sans-serif;box-shadow:0 1px 3px #112c2652;width:clamp(19px,1.64vw,26px);height:clamp(19px,1.64vw,26px);border:1.3px solid #fffff7;border-radius:50%;z-index:2}
+.pin:hover,.pin:focus-visible,.pin.selected{transform:translate(-50%,-50%) scale(1.25);background:#a84020;z-index:5}
+.pin.selected{box-shadow:0 0 0 4px #ad5e3047}
+.mapkey{display:flex;align-items:center;gap:11px;font-size:12px;color:var(--dim);line-height:1.35;margin-top:12px}
+.mapkey span{display:flex;align-items:center;gap:5px}.mapkey i{display:inline-block;width:10px;height:10px}
+.mapkey span:nth-child(1) i{background:#98442c;clip-path:polygon(50% 0,100% 100%,50% 77%,0 100%)}
+.mapkey span:nth-child(2) i{background:#9a553f}.mapkey span:nth-child(3) i{background:#e5b989}
+#hover{margin-left:auto;color:var(--ink);font-weight:500;text-align:right;min-height:16px}
+.index{margin-top:25px;padding-top:15px;border-top:1px solid var(--rule)}
+.index .kicker{color:var(--clay)}
+.indexhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);column-gap:28px}
+li button{width:100%;min-height:44px;display:flex;align-items:center;gap:12px;padding:10px 9px;line-height:1.4;border-bottom:1px solid #d6dbd3;text-align:left}
+li button span,li button time{font:500 13px/1.5 "Avenir Next",Arial,sans-serif;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+li button span{color:var(--clay);min-width:17px}li button time{color:#5b7064;margin-left:auto}
+li button b{font-weight:500;font-size:14px}li button:hover{background:#e4ebe2}
+li button[aria-current=true]{background:#174b3e;color:white}li button[aria-current=true] span{color:var(--ochre)}li button[aria-current=true] time{color:#eeeadc}
+footer{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:start;margin:34px 0 38px;border-top:2px solid #9bb0a3;padding:19px 0;color:#52675e;font-size:13px;line-height:1.8}footer nav{gap:15px}
+@media(min-width:1000px){.movie{position:sticky;top:18px}.caption{min-height:99px}}
+@media(max-width:1060px){.media{grid-template-columns:minmax(0,1fr) 31%}.wrap{width:95%}.controls{gap:5px;flex-wrap:wrap}#clock{display:none}.mapkey{gap:7px}#hover{display:none}.caption{gap:10px}.pin{width:17px;height:17px;font-size:9px}.index{margin-top:10px}.mapkey{font-size:11px}}
+@media(max-width:820px){.media{display:flex;flex-direction:column;align-items:stretch}.mast{min-height:74px}.mast .kicker{display:none}.identity{gap:14px}.identity img{width:124px}.identity h1{font-size:19px;padding-left:14px;letter-spacing:.07em}.wrap{width:92%}.titles{margin:16px 0 11px}.titles nav{gap:12px;font-size:12px}.titles .kicker{font-size:10px}.caption{grid-template-columns:35px 1fr auto;align-items:start}#chapter{font-size:19px;line-height:35px}#title{font-size:19px}#note{font-size:13px}.figuretitle{margin-top:8px}.atlas{max-width:455px;margin:auto}.pin{width:21px;height:21px;font-size:10px}.mapkey{justify-content:center;gap:14px}.index{margin-top:24px}ol{grid-template-columns:1fr 1fr;gap:0 10px}footer{grid-template-columns:1fr}.controls button{width:30px;height:30px}}
+@media(max-width:540px){.titles .kicker{display:none}.titles nav{width:100%;justify-content:space-between;gap:4px}.identity img{width:103px}.identity h1{font-size:17px}.caption{gap:9px}#note{grid-column:1/-1}.pin{width:19px;height:19px;font-size:9px}ol{grid-template-columns:1fr}.index .kicker{font-size:9px}.figuretitle h2,.index h2{font-size:16px}.figuretitle p{font-size:11px}}
+
+.layers:not([hidden]){display:flex;gap:2px;background:#e1e7df;padding:3px;border-radius:5px;font-size:12px;font-weight:550}
+.layers button{padding:4px 12px;line-height:1.3;border-radius:3px;white-space:nowrap}
+.layers [aria-pressed=true]{background:#154338;color:#fffdf6}
+#photo{object-fit:cover;opacity:0}
+.atlas.photo #photo{opacity:1}
+.atlas.photo .maptext,.atlas.photo .maptext text,.atlas.photo text{fill:white;stroke:#0b201c;paint-order:stroke fill;stroke-width:3px}
+.atlas.photo .pin{background:#103329;box-shadow:0 1px 5px #051811ae;border-color:white}
+.atlas.photo .pin.selected,.atlas.photo .pin:hover{background:#a84020}
+.atlas.photo #eye path:last-child{fill:#e57440;stroke:white}
+.atlas.photo #sight{stroke:#ffd39e}
+.atlas.photo .northarrow{fill:white;stroke:#214236;stroke-width:3}
+.mapkey span:nth-child(4){color:var(--dim)}
+@media(max-width:1150px){.layers button{padding:4px 7px}.figuretitle h2{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap mast"><div class="identity"><img src="@@CREST@@" alt="中山大学"><h1>广州校区东校园</h1></div><div class="kicker">GUANGZHOU &nbsp; / &nbsp; EAST CAMPUS <b>2026</b></div></div></header>
+<main class="wrap">
+<div class="titles"><span class="kicker">三维校园导览　/　01′48″</span><nav><a href="中山大学东校园 · 2026.mp4">单独播放影片</a>@@SHARE@@<a href="东校园建模核对图.png">查看核对图</a><a href="中山大学东校园_2026.blend" download>Blender 工程</a></nav></div>
+<div class="media">
+<section class="movie" aria-label="校园短片"><div class="screen"><video id="video" controls preload="metadata" playsinline poster="封面.jpg" src="中山大学东校园 · 2026.mp4" aria-label="中山大学广州校区东校园三维展示"></video><p class="alert" id="error" hidden>请将导览和同目录下的 MP4 一起打开。<br>也可直接用本地播放器打开影片。</p></div>
+<div class="caption"><span id="chapter">01</span><div><h2 id="title">江岸初见</h2><p id="note"></p></div><div class="controls"><span id="clock">00:00 / 01:48</span><button id="prev" aria-label="上一镜头" title="上一镜头"><svg viewBox="0 0 24 24"><path d="M15 4 7 12 15 20"/></svg></button><button id="next" aria-label="下一镜头" title="下一镜头"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div></div>
+</section>
+<figure><figcaption class="figuretitle"><h2>机位与朝向</h2><div class="layers" role="group" aria-label="切换地图图层" @@AVAIL@@><button id="planbtn" aria-pressed="true">轮廓</button><button id="viewbtn" aria-pressed="false">三维俯视</button></div></figcaption>
+<div class="atlas" id="atlas">
+<img alt="由模型平面投影制作的东校园示意图，北朝上" src="@@ATLAS@@">
+<img id="photo" alt="同一位置的三维场景俯视图" src="@@PHOTO@@">
+<svg viewBox="0 0 1410 1725" aria-hidden="true">
+<defs><linearGradient id="fan" x2="0" y2="1"><stop stop-color="#c26e38" stop-opacity=".13"/><stop offset="1" stop-color="#bd4925" stop-opacity=".55"/></linearGradient></defs>
+<g class="maptext"><text x="122" y="229" fill="#507b85" font-size="47">珠 江</text><text x="257" y="1054">月影坡</text><text x="414" y="722" fill="#426775" transform="rotate(-37 414 722)">谷 河</text><text x="1163" y="954">中环东路</text><text x="993" y="276" fill="#406576">活水来湖</text></g>
+<g transform="translate(1295 1535)" fill="#183f36"><text y="-64" text-anchor="middle" font-family="Avenir Next,Arial" font-size="34">N</text><path class="northarrow" d="M0 -43 26 43 0 24 -26 43Z"/></g>
+<path d="M57 1659h200" stroke="#193b34" stroke-width="11"/><path d="M157 1659h100" stroke="#fff" stroke-width="6"/><text x="57" y="1631" font-size="28" fill="#23483f">200 m</text>
+<path id="sight" stroke="#bd502b" stroke-width="3.8" stroke-dasharray="11 10" fill="none"/>
+<g id="eye"><path id="cone" fill="url(#fan)" stroke="#b76036" stroke-width="1.7"/><path d="M0 -29 19 18 0 10 -19 18Z" fill="#a6381b" stroke="#fffaf4" stroke-width="5" stroke-linejoin="round"/></g>
+</svg></div>
+<div class="mapkey"><span><i></i>相机</span><span class="plankey"><i></i>建筑</span><span class="plankey"><i></i>工地</span><span>点编号跳转</span><b id="hover"></b></div>
+</figure></div>
+<section class="index" aria-label="镜头索引"><div class="indexhead"><h2>镜头索引</h2><span class="kicker">23 个镜头　/　24 FPS　/　1080P</span></div><ol id="cuts"></ol></section>
+<footer><p>按公开图纸和影像推演的校园外观。楼高、部分立面、植被和施工状态为近似表达。<br>镜头朝向按三维工程投影，出界时相机以图边标识。周边数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL。</p>
+<nav><a href="镜头一览.jpg">镜头一览</a><a href="镜头表.csv">镜头表</a><a href="楼群投影核对.csv">轮廓核对表</a><a href="说明.md">资料与说明</a></nav></footer>
+</main>
+<script>
+const shots=@@SCENE@@;
+const $=id=>document.getElementById(id),vid=$('video'),buttons=[],pins=[];
+const pad=n=>String(n).padStart(2,'0');
+const stamp=n=>pad(Math.floor(n/60))+':'+pad(Math.floor(n%60));
+let active=-1;
+function setMap(photo){
+  $('atlas').classList.toggle('photo',photo);
+  $('planbtn').setAttribute('aria-pressed',String(!photo));
+  $('viewbtn').setAttribute('aria-pressed',String(photo));
+  document.querySelectorAll('.plankey').forEach(el=>el.style.display=photo?'none':'flex');
+}
+$('planbtn').onclick=()=>setMap(false);
+$('viewbtn').onclick=()=>setMap(true);
+
+function seek(k){
+  k=Math.min(shots.length-1,Math.max(0,k));
+  const at=(shots[k].start-1)/24;
+  vid.currentTime=at+0.0001;
+  if(matchMedia('(max-width:820px)').matches)vid.scrollIntoView({block:'center',behavior:'smooth'});
+  update(at);
+  vid.play().catch(()=>{});
+}
+for(const [k,s] of shots.entries()){
+  const row=document.createElement('li'),bt=document.createElement('button');
+  const at=(s.start-1)/24;
+  bt.innerHTML='<span>'+pad(s.number)+'</span><b>'+s.name+'</b><time>'+stamp(at)+(at%1?'.5':'')+'</time>';
+  bt.onclick=()=>seek(k);row.append(bt);$('cuts').append(row);buttons.push(bt);
+  if(!s.pin)continue;
+  const pin=document.createElement('button');
+  pin.style.left=((s.pin[0]+838)/14.1)+'%';pin.style.top=((643-s.pin[1])/17.25)+'%';
+  pin.textContent=pad(s.number);pin.className='pin';pin.title=s.name;
+  pin.setAttribute('aria-label',s.name+'，跳转到第'+s.number+'镜');
+  pin.onclick=()=>seek(k);
+  pin.onmouseenter=pin.onfocus=()=>$('hover').textContent=s.name;
+  pin.onmouseleave=pin.onblur=()=>$('hover').textContent='';
+  $('atlas').append(pin);pins.push([pin,s.number]);
+}
+function update(t){
+  const f=Math.min(2592,t*24+1.00001);
+  const k=shots.findLastIndex(s=>s.start<=f);
+  if(k<0)return;
+  const s=shots[k];
+  if(k!==active){
+    active=k;$('chapter').textContent=pad(s.number);$('title').textContent=s.name;$('note').textContent=s.note;
+    $('prev').disabled=!k;$('next').disabled=k===shots.length-1;
+    for(const [i,b] of buttons.entries())b.setAttribute('aria-current',String(i===k));
+    for(const [p,n] of pins)p.classList.toggle('selected',(s.number===3?2:s.number===9?7:s.number)===n);
+  }
+  $('clock').textContent=stamp(t)+' / 01:48';
+  const u=Math.min(1,Math.max(0,(f-s.start)/(s.end-s.start))),q=s.v*u+(1-s.v)*u*u*(3-2*u);
+  const interp=(a,b,c)=>a.map((v,i)=>v+q*(b[i]-v)+4*q*(1-q)*c[i]);
+  const pos=interp(s.e0,s.e1,s.arc),target=interp(s.d0,s.d1,s.drift);
+  const tx=838+target[0],ty=643-target[1],x0=838+pos[0],y0=643-pos[1];
+  const near=Math.min(1,Math.abs(((x0<tx?37:1373)-tx)/(x0-tx)),Math.abs(((y0<ty?37:1688)-ty)/(y0-ty)));
+  const x=tx+(x0-tx)*near,y=ty+(y0-ty)*near;
+  const theta=Math.atan2(tx-x,y-ty)*180/Math.PI,len=Math.min(224,Math.hypot(tx-x,ty-y)*.78),w=len*18/(s.l0+q*(s.l1-s.l0));
+  $('eye').setAttribute('transform','translate('+x+' '+y+') rotate('+theta+')');
+  $('cone').setAttribute('d','M0 0L'+(-w)+' '+(-len)+'H'+w+'Z');
+  $('sight').setAttribute('d','M'+x+' '+y+'L'+tx+' '+ty);
+}
+$('prev').onclick=()=>seek(active-1);$('next').onclick=()=>seek(active+1);
+vid.addEventListener('error',()=>$('error').hidden=false);
+if(vid.error)$('error').hidden=false;
+for(const k of ['timeupdate','loadedmetadata','seeked','pause','ended'])vid.addEventListener(k,()=>update(vid.currentTime));
+update(0);
+</script>
+</body></html>

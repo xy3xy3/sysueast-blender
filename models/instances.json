@@ -1,0 +1,699 @@
+{
+  "totalInstances": 40957,
+  "strideFloats": 12,
+  "groups": [
+    {
+      "protoId": "p_000",
+      "protoName": "两轮 0",
+      "category": "bikes",
+      "count": 106,
+      "floatOffset": 0
+    },
+    {
+      "protoId": "p_001",
+      "protoName": "两轮 1",
+      "category": "bikes",
+      "count": 97,
+      "floatOffset": 1272
+    },
+    {
+      "protoId": "p_002",
+      "protoName": "两轮 2",
+      "category": "bikes",
+      "count": 113,
+      "floatOffset": 2436
+    },
+    {
+      "protoId": "p_003",
+      "protoName": "两轮 3",
+      "category": "bikes",
+      "count": 89,
+      "floatOffset": 3792
+    },
+    {
+      "protoId": "p_004",
+      "protoName": "两轮 4",
+      "category": "bikes",
+      "count": 57,
+      "floatOffset": 4860
+    },
+    {
+      "protoId": "p_005",
+      "protoName": "两轮 5",
+      "category": "bikes",
+      "count": 66,
+      "floatOffset": 5544
+    },
+    {
+      "protoId": "p_006",
+      "protoName": "两轮 6",
+      "category": "bikes",
+      "count": 54,
+      "floatOffset": 6336
+    },
+    {
+      "protoId": "p_007",
+      "protoName": "两轮 7",
+      "category": "bikes",
+      "count": 71,
+      "floatOffset": 6984
+    },
+    {
+      "protoId": "p_008",
+      "protoName": "两轮 8",
+      "category": "bikes",
+      "count": 57,
+      "floatOffset": 7836
+    },
+    {
+      "protoId": "p_009",
+      "protoName": "两轮 9",
+      "category": "bikes",
+      "count": 67,
+      "floatOffset": 8520
+    },
+    {
+      "protoId": "p_010",
+      "protoName": "分类回收桶",
+      "category": "lights",
+      "count": 8,
+      "floatOffset": 9324
+    },
+    {
+      "protoId": "p_011",
+      "protoName": "华南乔木 0.00",
+      "category": "woodland_trees",
+      "count": 1684,
+      "floatOffset": 9420
+    },
+    {
+      "protoId": "p_012",
+      "protoName": "华南乔木 0.01",
+      "category": "woodland_trees",
+      "count": 1721,
+      "floatOffset": 29628
+    },
+    {
+      "protoId": "p_013",
+      "protoName": "华南乔木 0.02",
+      "category": "woodland_trees",
+      "count": 1730,
+      "floatOffset": 50280
+    },
+    {
+      "protoId": "p_014",
+      "protoName": "华南乔木 0.03",
+      "category": "woodland_trees",
+      "count": 1633,
+      "floatOffset": 71040
+    },
+    {
+      "protoId": "p_015",
+      "protoName": "华南乔木 0.04",
+      "category": "woodland_trees",
+      "count": 1680,
+      "floatOffset": 90636
+    },
+    {
+      "protoId": "p_016",
+      "protoName": "华南乔木 0.05",
+      "category": "woodland_trees",
+      "count": 1686,
+      "floatOffset": 110796
+    },
+    {
+      "protoId": "p_017",
+      "protoName": "华南乔木 0.06",
+      "category": "woodland_trees",
+      "count": 1725,
+      "floatOffset": 131028
+    },
+    {
+      "protoId": "p_018",
+      "protoName": "华南乔木 0.07",
+      "category": "woodland_trees",
+      "count": 1637,
+      "floatOffset": 151728
+    },
+    {
+      "protoId": "p_019",
+      "protoName": "华南乔木 0.08",
+      "category": "woodland_trees",
+      "count": 1683,
+      "floatOffset": 171372
+    },
+    {
+      "protoId": "p_020",
+      "protoName": "华南乔木 0.09",
+      "category": "woodland_trees",
+      "count": 1591,
+      "floatOffset": 191568
+    },
+    {
+      "protoId": "p_021",
+      "protoName": "华南乔木 0.10",
+      "category": "woodland_trees",
+      "count": 1632,
+      "floatOffset": 210660
+    },
+    {
+      "protoId": "p_022",
+      "protoName": "华南乔木 1.00",
+      "category": "roadside_trees",
+      "count": 430,
+      "floatOffset": 230244
+    },
+    {
+      "protoId": "p_023",
+      "protoName": "华南乔木 1.01",
+      "category": "roadside_trees",
+      "count": 404,
+      "floatOffset": 235404
+    },
+    {
+      "protoId": "p_024",
+      "protoName": "华南乔木 1.02",
+      "category": "roadside_trees",
+      "count": 439,
+      "floatOffset": 240252
+    },
+    {
+      "protoId": "p_025",
+      "protoName": "华南乔木 1.03",
+      "category": "roadside_trees",
+      "count": 492,
+      "floatOffset": 245520
+    },
+    {
+      "protoId": "p_026",
+      "protoName": "华南乔木 1.04",
+      "category": "roadside_trees",
+      "count": 377,
+      "floatOffset": 251424
+    },
+    {
+      "protoId": "p_027",
+      "protoName": "华南乔木 1.05",
+      "category": "roadside_trees",
+      "count": 341,
+      "floatOffset": 255948
+    },
+    {
+      "protoId": "p_028",
+      "protoName": "华南乔木 1.06",
+      "category": "roadside_trees",
+      "count": 458,
+      "floatOffset": 260040
+    },
+    {
+      "protoId": "p_029",
+      "protoName": "华南乔木 1.07",
+      "category": "roadside_trees",
+      "count": 413,
+      "floatOffset": 265536
+    },
+    {
+      "protoId": "p_030",
+      "protoName": "华南乔木 1.08",
+      "category": "roadside_trees",
+      "count": 465,
+      "floatOffset": 270492
+    },
+    {
+      "protoId": "p_031",
+      "protoName": "华南乔木 1.09",
+      "category": "roadside_trees",
+      "count": 449,
+      "floatOffset": 276072
+    },
+    {
+      "protoId": "p_032",
+      "protoName": "华南乔木 1.10",
+      "category": "roadside_trees",
+      "count": 376,
+      "floatOffset": 281460
+    },
+    {
+      "protoId": "p_033",
+      "protoName": "华南乔木 1.11",
+      "category": "roadside_trees",
+      "count": 389,
+      "floatOffset": 285972
+    },
+    {
+      "protoId": "p_034",
+      "protoName": "华南乔木 1.12",
+      "category": "roadside_trees",
+      "count": 409,
+      "floatOffset": 290640
+    },
+    {
+      "protoId": "p_035",
+      "protoName": "华南乔木 2.00",
+      "category": "roadside_trees",
+      "count": 121,
+      "floatOffset": 295548
+    },
+    {
+      "protoId": "p_036",
+      "protoName": "华南乔木 2.01",
+      "category": "roadside_trees",
+      "count": 114,
+      "floatOffset": 297000
+    },
+    {
+      "protoId": "p_037",
+      "protoName": "华南乔木 2.02",
+      "category": "roadside_trees",
+      "count": 98,
+      "floatOffset": 298368
+    },
+    {
+      "protoId": "p_038",
+      "protoName": "华南乔木 2.03",
+      "category": "roadside_trees",
+      "count": 99,
+      "floatOffset": 299544
+    },
+    {
+      "protoId": "p_039",
+      "protoName": "华南乔木 2.04",
+      "category": "roadside_trees",
+      "count": 78,
+      "floatOffset": 300732
+    },
+    {
+      "protoId": "p_040",
+      "protoName": "华南乔木 2.05",
+      "category": "roadside_trees",
+      "count": 60,
+      "floatOffset": 301668
+    },
+    {
+      "protoId": "p_041",
+      "protoName": "华南乔木 2.06",
+      "category": "roadside_trees",
+      "count": 95,
+      "floatOffset": 302388
+    },
+    {
+      "protoId": "p_042",
+      "protoName": "华南乔木 2.07",
+      "category": "roadside_trees",
+      "count": 104,
+      "floatOffset": 303528
+    },
+    {
+      "protoId": "p_043",
+      "protoName": "华南乔木 2.08",
+      "category": "roadside_trees",
+      "count": 60,
+      "floatOffset": 304776
+    },
+    {
+      "protoId": "p_044",
+      "protoName": "华南乔木 2.09",
+      "category": "roadside_trees",
+      "count": 114,
+      "floatOffset": 305496
+    },
+    {
+      "protoId": "p_045",
+      "protoName": "华南乔木 2.10",
+      "category": "roadside_trees",
+      "count": 47,
+      "floatOffset": 306864
+    },
+    {
+      "protoId": "p_046",
+      "protoName": "华南乔木 3.00",
+      "category": "roadside_trees",
+      "count": 13,
+      "floatOffset": 307428
+    },
+    {
+      "protoId": "p_047",
+      "protoName": "华南乔木 3.01",
+      "category": "roadside_trees",
+      "count": 10,
+      "floatOffset": 307584
+    },
+    {
+      "protoId": "p_048",
+      "protoName": "华南乔木 3.03",
+      "category": "roadside_trees",
+      "count": 11,
+      "floatOffset": 307704
+    },
+    {
+      "protoId": "p_049",
+      "protoName": "双臂高灯",
+      "category": "lights",
+      "count": 503,
+      "floatOffset": 307836
+    },
+    {
+      "protoId": "p_050",
+      "protoName": "在校师生 00",
+      "category": "people",
+      "count": 17,
+      "floatOffset": 313872
+    },
+    {
+      "protoId": "p_051",
+      "protoName": "在校师生 01",
+      "category": "people",
+      "count": 14,
+      "floatOffset": 314076
+    },
+    {
+      "protoId": "p_052",
+      "protoName": "在校师生 02",
+      "category": "people",
+      "count": 16,
+      "floatOffset": 314244
+    },
+    {
+      "protoId": "p_053",
+      "protoName": "在校师生 03",
+      "category": "people",
+      "count": 14,
+      "floatOffset": 314436
+    },
+    {
+      "protoId": "p_054",
+      "protoName": "在校师生 04",
+      "category": "people",
+      "count": 18,
+      "floatOffset": 314604
+    },
+    {
+      "protoId": "p_055",
+      "protoName": "在校师生 05",
+      "category": "people",
+      "count": 21,
+      "floatOffset": 314820
+    },
+    {
+      "protoId": "p_056",
+      "protoName": "在校师生 06",
+      "category": "people",
+      "count": 14,
+      "floatOffset": 315072
+    },
+    {
+      "protoId": "p_057",
+      "protoName": "在校师生 07",
+      "category": "people",
+      "count": 20,
+      "floatOffset": 315240
+    },
+    {
+      "protoId": "p_058",
+      "protoName": "在校师生 08",
+      "category": "people",
+      "count": 14,
+      "floatOffset": 315480
+    },
+    {
+      "protoId": "p_059",
+      "protoName": "在校师生 09",
+      "category": "people",
+      "count": 29,
+      "floatOffset": 315648
+    },
+    {
+      "protoId": "p_060",
+      "protoName": "在校师生 10",
+      "category": "people",
+      "count": 16,
+      "floatOffset": 315996
+    },
+    {
+      "protoId": "p_061",
+      "protoName": "在校师生 11",
+      "category": "people",
+      "count": 18,
+      "floatOffset": 316188
+    },
+    {
+      "protoId": "p_062",
+      "protoName": "在校师生 12",
+      "category": "people",
+      "count": 15,
+      "floatOffset": 316404
+    },
+    {
+      "protoId": "p_063",
+      "protoName": "在校师生 13",
+      "category": "people",
+      "count": 14,
+      "floatOffset": 316584
+    },
+    {
+      "protoId": "p_064",
+      "protoName": "在校师生 14",
+      "category": "people",
+      "count": 22,
+      "floatOffset": 316752
+    },
+    {
+      "protoId": "p_065",
+      "protoName": "在校师生 15",
+      "category": "people",
+      "count": 15,
+      "floatOffset": 317016
+    },
+    {
+      "protoId": "p_066",
+      "protoName": "在校师生 16",
+      "category": "people",
+      "count": 23,
+      "floatOffset": 317196
+    },
+    {
+      "protoId": "p_067",
+      "protoName": "在校师生 17",
+      "category": "people",
+      "count": 17,
+      "floatOffset": 317472
+    },
+    {
+      "protoId": "p_068",
+      "protoName": "大王椰 0",
+      "category": "garden",
+      "count": 10,
+      "floatOffset": 317676
+    },
+    {
+      "protoId": "p_069",
+      "protoName": "大王椰 1",
+      "category": "garden",
+      "count": 13,
+      "floatOffset": 317796
+    },
+    {
+      "protoId": "p_070",
+      "protoName": "大王椰 2",
+      "category": "garden",
+      "count": 8,
+      "floatOffset": 317952
+    },
+    {
+      "protoId": "p_071",
+      "protoName": "大王椰 3",
+      "category": "garden",
+      "count": 15,
+      "floatOffset": 318048
+    },
+    {
+      "protoId": "p_072",
+      "protoName": "灌木 0",
+      "category": "garden",
+      "count": 2841,
+      "floatOffset": 318228
+    },
+    {
+      "protoId": "p_073",
+      "protoName": "灌木 1",
+      "category": "garden",
+      "count": 1529,
+      "floatOffset": 352320
+    },
+    {
+      "protoId": "p_074",
+      "protoName": "灌木 2",
+      "category": "garden",
+      "count": 2941,
+      "floatOffset": 370668
+    },
+    {
+      "protoId": "p_075",
+      "protoName": "灌木 3",
+      "category": "garden",
+      "count": 1608,
+      "floatOffset": 405960
+    },
+    {
+      "protoId": "p_076",
+      "protoName": "灌木 4",
+      "category": "garden",
+      "count": 135,
+      "floatOffset": 425256
+    },
+    {
+      "protoId": "p_077",
+      "protoName": "灌木 5",
+      "category": "garden",
+      "count": 685,
+      "floatOffset": 426876
+    },
+    {
+      "protoId": "p_078",
+      "protoName": "灌木 6",
+      "category": "garden",
+      "count": 720,
+      "floatOffset": 435096
+    },
+    {
+      "protoId": "p_079",
+      "protoName": "白色弯臂路灯",
+      "category": "lights",
+      "count": 1028,
+      "floatOffset": 443736
+    },
+    {
+      "protoId": "p_080",
+      "protoName": "私家车 0",
+      "category": "traffic",
+      "count": 146,
+      "floatOffset": 456072
+    },
+    {
+      "protoId": "p_081",
+      "protoName": "私家车 1",
+      "category": "traffic",
+      "count": 137,
+      "floatOffset": 457824
+    },
+    {
+      "protoId": "p_082",
+      "protoName": "私家车 2",
+      "category": "traffic",
+      "count": 149,
+      "floatOffset": 459468
+    },
+    {
+      "protoId": "p_083",
+      "protoName": "私家车 3",
+      "category": "traffic",
+      "count": 115,
+      "floatOffset": 461256
+    },
+    {
+      "protoId": "p_084",
+      "protoName": "私家车 4",
+      "category": "traffic",
+      "count": 136,
+      "floatOffset": 462636
+    },
+    {
+      "protoId": "p_085",
+      "protoName": "私家车 5",
+      "category": "traffic",
+      "count": 133,
+      "floatOffset": 464268
+    },
+    {
+      "protoId": "p_086",
+      "protoName": "私家车 6",
+      "category": "traffic",
+      "count": 121,
+      "floatOffset": 465864
+    },
+    {
+      "protoId": "p_087",
+      "protoName": "私家车 7",
+      "category": "traffic",
+      "count": 130,
+      "floatOffset": 467316
+    },
+    {
+      "protoId": "p_088",
+      "protoName": "私家车 8",
+      "category": "traffic",
+      "count": 111,
+      "floatOffset": 468876
+    },
+    {
+      "protoId": "p_089",
+      "protoName": "绿篱 0",
+      "category": "garden",
+      "count": 12,
+      "floatOffset": 470208
+    },
+    {
+      "protoId": "p_090",
+      "protoName": "绿篱 1",
+      "category": "garden",
+      "count": 24,
+      "floatOffset": 470352
+    },
+    {
+      "protoId": "p_091",
+      "protoName": "绿篱 2",
+      "category": "garden",
+      "count": 82,
+      "floatOffset": 470640
+    },
+    {
+      "protoId": "p_092",
+      "protoName": "草尖 0",
+      "category": "garden",
+      "count": 515,
+      "floatOffset": 471624
+    },
+    {
+      "protoId": "p_093",
+      "protoName": "草尖 1",
+      "category": "garden",
+      "count": 533,
+      "floatOffset": 477804
+    },
+    {
+      "protoId": "p_094",
+      "protoName": "路口指引牌",
+      "category": "lights",
+      "count": 12,
+      "floatOffset": 484200
+    },
+    {
+      "protoId": "p_095",
+      "protoName": "长凳",
+      "category": "lights",
+      "count": 29,
+      "floatOffset": 484344
+    },
+    {
+      "protoId": "p_096",
+      "protoName": "麦冬草 0",
+      "category": "garden",
+      "count": 183,
+      "floatOffset": 484692
+    },
+    {
+      "protoId": "p_097",
+      "protoName": "麦冬草 1",
+      "category": "garden",
+      "count": 194,
+      "floatOffset": 486888
+    },
+    {
+      "protoId": "p_098",
+      "protoName": "麦冬草 2",
+      "category": "garden",
+      "count": 189,
+      "floatOffset": 489216
+    }
+  ]
+}

@@ -17,3 +17,6 @@ output/*
 !output/楼群投影核对.csv
 !output/东校园建模核对图.png
 !output/说明.md
+web/node_modules/
+web/dist/
+web/public/models/

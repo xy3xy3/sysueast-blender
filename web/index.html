@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>中山大学东校园 · 2026 三维漫游</title>
+    <meta name="description" content="中山大学广州校区东校园 2026 Blender 室外三维模型 Three.js 网页交互预览" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="viewport"></canvas>
+
+      <!-- Top-left title badge -->
+      <header class="hud-header">
+        <div class="brand">
+          <div class="brand-title">中山大学东校园 · 2026</div>
+          <div class="brand-sub">SYSU East Campus 3D Web Viewer</div>
+        </div>
+        <div class="header-actions">
+          <button id="btn-tour" class="pill-btn" title="按 23 个电影镜头自动巡游">
+            <span class="dot"></span> 自动巡游
+          </button>
+          <button id="btn-toggle-panel" class="pill-btn" title="展开/收起控制面板">面板</button>
+        </div>
+      </header>
+
+      <!-- Loading overlay / progress bar -->
+      <div id="loading-bar" class="loading-bar">
+        <div class="loading-text" id="loading-text">正在加载核心建筑…</div>
+        <div class="loading-track"><div class="loading-fill" id="loading-fill"></div></div>
+      </div>
+
+      <!-- Right collapsible sidebar -->
+      <aside id="panel" class="panel">
+        <div class="panel-tabs">
+          <button class="tab-btn active" data-tab="shots">镜头机位 (29)</button>
+          <button class="tab-btn" data-tab="layers">画质与图层</button>
+        </div>
+
+        <div id="tab-shots" class="tab-content active">
+          <div class="section-label">拓展鸟瞰机位</div>
+          <div id="shots-overview" class="shot-grid"></div>
+          <div class="section-label">23 个电影镜头</div>
+          <div id="shots-film" class="shot-list"></div>
+        </div>
+
+        <div id="tab-layers" class="tab-content">
+          <div class="section-label">岭南天光</div>
+          <div class="mood-row">
+            <button class="mood-btn active" data-mood="day">晴朗正午</button>
+            <button class="mood-btn" data-mood="spring">午后暖阳</button>
+            <button class="mood-btn" data-mood="gold">暮色东园</button>
+          </div>
+
+          <div class="section-label">渲染清晰度</div>
+          <div class="control-group">
+            <label class="toggle-row">
+              <span>实时日光阴影</span>
+              <input type="checkbox" id="opt-shadows" checked />
+            </label>
+            <label class="toggle-row">
+              <span>空气透视雾效</span>
+              <input type="checkbox" id="opt-fog" checked />
+            </label>
+            <label class="toggle-row">
+              <span>高分屏抗锯齿 (2x DPR)</span>
+              <input type="checkbox" id="opt-hidpi" checked />
+            </label>
+          </div>
+
+          <div class="section-label">场景图层</div>
+          <div class="control-group" id="layer-toggles">
+            <label class="toggle-row">
+              <span>宿舍区与广州远景</span>
+              <input type="checkbox" data-layer="outer" checked />
+            </label>
+            <label class="toggle-row">
+              <span>校园行道树 (6,466)</span>
+              <input type="checkbox" data-layer="roadside_trees" checked />
+            </label>
+            <label class="toggle-row">
+              <span>岛岸林地 (18,402)</span>
+              <input type="checkbox" data-layer="woodland_trees" checked />
+            </label>
+            <label class="toggle-row">
+              <span>花园灌木与大王椰 (12,237)</span>
+              <input type="checkbox" data-layer="garden" checked />
+            </label>
+            <label class="toggle-row">
+              <span>车辆与单车 (1,955)</span>
+              <input type="checkbox" data-layer="vehicles" checked />
+            </label>
+            <label class="toggle-row">
+              <span>路灯与校园师生 (1,897)</span>
+              <input type="checkbox" data-layer="details" checked />
+            </label>
+          </div>
+
+          <div class="section-label">操作说明</div>
+          <div class="help-box">
+            <div><b>左键拖拽</b>：旋转视角 · <b>右键拖拽</b>：平移</div>
+            <div><b>滚轮</b>：缩放 · <b>点击建筑</b>：查看名称</div>
+            <div><b>W A S D / Q E</b>：自由飞行（按住 Shift 加速）</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Bottom-left selection & stats -->
+      <footer class="hud-footer">
+        <div id="picked-info" class="picked-info hidden"></div>
+        <div class="stats-pill" id="stats-pill">
+          <span id="stat-fps">-- FPS</span>
+          <span class="sep">·</span>
+          <span id="stat-tris">-- M tris</span>
+          <span class="sep">·</span>
+          <span id="stat-calls">-- calls</span>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
